@@ -1,0 +1,50 @@
+# =========================
+# 🔐 Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+
+# Virtual Environment
+env/
+venv/
+ENV/
+
+# Django
+*.log
+media/
+staticfiles/
+
+# =========================
+# 🤖 ML Model (VERY IMPORTANT)
+# =========================
+backend/Deepfake-Detection-Exp-02-22/
+backend/api/deepfake_model.h5
+
+# =========================
+# 🌐 React / Node (BIGGEST ISSUE)
+# =========================
+frontend/ui/node_modules/
+frontend/ui/dist/
+frontend/ui/build/
+
+# =========================
+# 🔧 Editor / OS
+# =========================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# =========================
+# 📦 Cache / Temp
+# =========================
+.cache/
+*.tmp
+
+# =========================
+# 🔐 Env files
+# =========================
+.env

@@ -1,0 +1,31 @@
+# Python
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Node
+node_modules/
+
+# React build
+dist/
+build/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Models
+*.h5
+*.pt
+*.pth
+*.bin
+backend/Deepfake-Detection-Exp-02-22/
